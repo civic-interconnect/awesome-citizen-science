@@ -53,6 +53,7 @@
 - [**Active Asteroids**](https://www.zooniverse.org/projects/fulsdavid/active-asteroids) - Zooniverse project identifying new active asteroids with the aid of machine learning.  
 - [**Disk Detective**](https://www.diskdetective.org/) - NASA-Zooniverse project searching for planet-forming disks around stars.  
 - [**Galaxy Zoo**](https://www.zooniverse.org/projects/zookeeper/galaxy-zoo/) - Large-scale effort where participants classify galaxy morphologies.  
+- 📱 [**Lost Skies**](https://solveovernight.org/lost-skies) - Volunteers compare 1872 aurora reports with weather records and telegraph accounts to map where the storm was observed.
 
 ### Civic Engagement Tools
 - [**Consul**](https://consuldemocracy.org/) - Open-source citizen participation platform used by cities worldwide for participatory budgeting, proposals, and processes.

@@ -88,6 +88,7 @@
 ### Distributed Computing
 - [**BOINC**](https://boinc.berkeley.edu/) - Open infrastructure that coordinates volunteer computing across domains including physics, biology, and climate modeling.  
 - [**Folding@home**](https://foldingathome.org) - Distributed computing project using volunteered processing power to simulate protein dynamics in disease research.  
+- [**Primehive**](https://adityarawat2007.github.io/primehive/) - Free Windows app where volunteers lend idle computer time to find and prove large prime numbers, with every find re-checked on a second machine.
 
 ### Ecology & Environment
 - 📱 [**eBird**](https://ebird.org/about) - Global database built from bird sightings reported by participants.  

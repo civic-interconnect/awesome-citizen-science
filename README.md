@@ -96,6 +96,7 @@
 - 📱 [**iNaturalist**](https://www.inaturalist.org) - Community platform where individuals document plants and animals to build a shared biodiversity record.  
 - [**Mapping Change**](https://www.zooniverse.org/projects/zooniverse/notes-from-nature) - Transcription of museum specimen labels to support biodiversity and climate research.  
 - 📱 [**Seek by iNaturalist**](https://www.inaturalist.org/pages/seek_app) - AI-powered mobile app that instantly identifies plants and animals using computer vision, encouraging nature exploration and species learning.
+- [**Labweave US Home Environmental Testing Open Data**](https://github.com/founden-bot/us-home-environmental-testing-data) - CC BY 4.0 US residential environmental testing datasets covering 1,475 state-certified well-water testing labs across 49 states, 51-state + 79-county free radon test kit programs, and 32-state university extension soil lab fees ([Zenodo DOI](https://doi.org/10.5281/zenodo.25801376), [Labweave Well Water & Radon Lookup](https://labweave.co/labs/well-water)).
 
 ### Field Research
 - [**Adventure Scientists**](https://www.adventurescientists.org/) - Platform connecting outdoor enthusiasts and adventurers with scientific research projects requiring data collection in remote locations.

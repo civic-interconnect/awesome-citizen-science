@@ -96,6 +96,7 @@
 - 📱 [**iNaturalist**](https://www.inaturalist.org) - Community platform where individuals document plants and animals to build a shared biodiversity record.  
 - [**Mapping Change**](https://www.zooniverse.org/projects/zooniverse/notes-from-nature) - Transcription of museum specimen labels to support biodiversity and climate research.  
 - 📱 [**Seek by iNaturalist**](https://www.inaturalist.org/pages/seek_app) - AI-powered mobile app that instantly identifies plants and animals using computer vision, encouraging nature exploration and species learning.
+- [**US home environmental testing data**](https://github.com/founden-bot/us-home-environmental-testing-data) - Private well and radon programs for 50 states and DC, local radon kit availability and university soil test fees. Includes free and paid options. [Archive](https://doi.org/10.5281/zenodo.25801376) and [companion drinking water lab registers](https://github.com/founden-bot/us-well-water-testing-labs).
 
 ### Field Research
 - [**Adventure Scientists**](https://www.adventurescientists.org/) - Platform connecting outdoor enthusiasts and adventurers with scientific research projects requiring data collection in remote locations.
